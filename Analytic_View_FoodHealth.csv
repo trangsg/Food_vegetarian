@@ -1,0 +1,847 @@
+food_name,food_category_name,is_vegetarian,nutrient_name,amount,unit_name,nutrient_missing
+"Hummus, commercial",Legumes and Legume Products,True,"Fatty acids, total saturated",2.22,G,False
+"Hummus, commercial",Legumes and Legume Products,True,Energy,229.0,KCAL,False
+"Hummus, commercial",Legumes and Legume Products,True,"Fiber, total dietary",5.4,G,False
+"Hummus, commercial",Legumes and Legume Products,True,Protein,7.35,G,False
+"Hummus, commercial",Legumes and Legume Products,True,Total lipid (fat),17.1,G,False
+"Hummus, commercial",Legumes and Legume Products,True,"Carbohydrate, by difference",14.9,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Carbohydrate, by difference",4.91,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Fatty acids, total saturated",1.11,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Total lipid (fat),1.9,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Protein,3.35,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Energy,50.0,KCAL,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Cholesterol,8.0,MG,False
+"Tomatoes, grape, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",5.51,G,False
+"Tomatoes, grape, raw",Vegetables and Vegetable Products,True,Energy,27.0,KCAL,False
+"Tomatoes, grape, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",2.1,G,False
+"Tomatoes, grape, raw",Vegetables and Vegetable Products,True,Protein,0.83,G,False
+"Tomatoes, grape, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.63,G,False
+"Beans, snap, green, canned, regular pack, drained solids",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",4.11,G,False
+"Beans, snap, green, canned, regular pack, drained solids",Vegetables and Vegetable Products,True,Total lipid (fat),0.39,G,False
+"Beans, snap, green, canned, regular pack, drained solids",Vegetables and Vegetable Products,True,Protein,1.04,G,False
+"Beans, snap, green, canned, regular pack, drained solids",Vegetables and Vegetable Products,True,Energy,21.0,KCAL,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",2.4,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,"Fatty acids, total saturated",0.039,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,Protein,2.57,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.34,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,Energy,32.0,KCAL,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",6.29,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Protein,3.38,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Total lipid (fat),0.95,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Energy,43.0,KCAL,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Fatty acids, total saturated",0.568,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Carbohydrate, by difference",5.19,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Cholesterol,5.0,MG,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Total lipid (fat),0.08,G,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Protein,3.43,G,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Cholesterol,3.0,MG,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,"Carbohydrate, by difference",4.89,G,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Energy,34.0,KCAL,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,"Fatty acids, total saturated",0.049,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Protein,3.28,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Energy,60.0,KCAL,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Cholesterol,12.0,MG,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,"Fatty acids, total saturated",1.86,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Total lipid (fat),3.2,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,"Carbohydrate, by difference",4.67,G,False
+"Frankfurter, beef, unheated",Sausages and Luncheon Meats,False,Protein,11.7,G,False
+"Frankfurter, beef, unheated",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",11.4,G,False
+"Frankfurter, beef, unheated",Sausages and Luncheon Meats,False,Total lipid (fat),28.0,G,False
+"Frankfurter, beef, unheated",Sausages and Luncheon Meats,False,Energy,314.0,KCAL,False
+"Frankfurter, beef, unheated",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",2.89,G,False
+"Nuts, almonds, dry roasted, with salt added",Nut and Seed Products,True,"Carbohydrate, by difference",16.2,G,False
+"Nuts, almonds, dry roasted, with salt added",Nut and Seed Products,True,"Fatty acids, total saturated",4.56,G,False
+"Nuts, almonds, dry roasted, with salt added",Nut and Seed Products,True,Energy,620.0,KCAL,False
+"Nuts, almonds, dry roasted, with salt added",Nut and Seed Products,True,"Fiber, total dietary",11.0,G,False
+"Nuts, almonds, dry roasted, with salt added",Nut and Seed Products,True,Total lipid (fat),57.8,G,False
+"Nuts, almonds, dry roasted, with salt added",Nut and Seed Products,True,Protein,20.4,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Total lipid (fat),11.0,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Energy,157.0,KCAL,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Cholesterol,48.0,MG,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,"Carbohydrate, by difference",6.86,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,"Fatty acids, total saturated",6.97,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Protein,7.81,G,False
+"Kale, raw",Vegetables and Vegetable Products,True,Protein,2.92,G,False
+"Kale, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",4.1,G,False
+"Kale, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",4.42,G,False
+"Kale, raw",Vegetables and Vegetable Products,True,Energy,35.0,KCAL,False
+"Kale, raw",Vegetables and Vegetable Products,True,Total lipid (fat),1.49,G,False
+"Egg, whole, raw, frozen, pasteurized",Dairy and Egg Products,False,"Carbohydrate, by difference",0.91,G,False
+"Egg, whole, raw, frozen, pasteurized",Dairy and Egg Products,False,Energy,150.0,KCAL,False
+"Egg, whole, raw, frozen, pasteurized",Dairy and Egg Products,False,Protein,12.3,G,False
+"Egg, whole, raw, frozen, pasteurized",Dairy and Egg Products,False,Cholesterol,420.0,MG,False
+"Egg, whole, raw, frozen, pasteurized",Dairy and Egg Products,False,Total lipid (fat),10.3,G,False
+"Egg, white, raw, frozen, pasteurized",Dairy and Egg Products,False,Total lipid (fat),0.16,G,False
+"Egg, white, raw, frozen, pasteurized",Dairy and Egg Products,False,Cholesterol,3.0,MG,False
+"Egg, white, raw, frozen, pasteurized",Dairy and Egg Products,False,Energy,48.0,KCAL,False
+"Egg, white, raw, frozen, pasteurized",Dairy and Egg Products,False,"Carbohydrate, by difference",0.74,G,False
+"Egg, white, raw, frozen, pasteurized",Dairy and Egg Products,False,Protein,10.1,G,False
+"Egg, white, dried",Dairy and Egg Products,False,"Carbohydrate, by difference",6.02,G,False
+"Egg, white, dried",Dairy and Egg Products,False,Protein,79.9,G,False
+"Egg, white, dried",Dairy and Egg Products,False,Total lipid (fat),0.65,G,False
+"Egg, white, dried",Dairy and Egg Products,False,Energy,376.0,KCAL,False
+"Egg, white, dried",Dairy and Egg Products,False,Cholesterol,17.0,MG,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,Energy,29.0,KCAL,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,"Fiber, total dietary",1.8,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,Total lipid (fat),0.19,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,"Carbohydrate, by difference",6.74,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,Protein,1.44,G,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Cholesterol,61.0,MG,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Protein,13.3,G,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Total lipid (fat),28.7,G,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Energy,328.0,KCAL,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",3.37,G,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",11.3,G,False
+"Onion rings, breaded, par fried, frozen, prepared, heated in oven",Vegetables and Vegetable Products,True,"Fiber, total dietary",2.4,G,False
+"Onion rings, breaded, par fried, frozen, prepared, heated in oven",Vegetables and Vegetable Products,True,Protein,4.52,G,False
+"Onion rings, breaded, par fried, frozen, prepared, heated in oven",Vegetables and Vegetable Products,True,"Fatty acids, total saturated",2.15,G,False
+"Onion rings, breaded, par fried, frozen, prepared, heated in oven",Vegetables and Vegetable Products,True,Total lipid (fat),14.4,G,False
+"Onion rings, breaded, par fried, frozen, prepared, heated in oven",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",36.3,G,False
+"Onion rings, breaded, par fried, frozen, prepared, heated in oven",Vegetables and Vegetable Products,True,Energy,288.0,KCAL,False
+"Pickles, cucumber, dill or kosher dill",Vegetables and Vegetable Products,True,Protein,0.48,G,False
+"Pickles, cucumber, dill or kosher dill",Vegetables and Vegetable Products,True,"Fiber, total dietary",1.0,G,False
+"Pickles, cucumber, dill or kosher dill",Vegetables and Vegetable Products,True,Energy,12.0,KCAL,False
+"Pickles, cucumber, dill or kosher dill",Vegetables and Vegetable Products,True,Total lipid (fat),0.43,G,False
+"Pickles, cucumber, dill or kosher dill",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",1.99,G,False
+"Peanut butter, smooth style, with salt",Legumes and Legume Products,True,Protein,22.5,G,False
+"Peanut butter, smooth style, with salt",Legumes and Legume Products,True,"Fiber, total dietary",4.8,G,False
+"Peanut butter, smooth style, with salt",Legumes and Legume Products,True,"Carbohydrate, by difference",22.3,G,False
+"Peanut butter, smooth style, with salt",Legumes and Legume Products,True,"Fatty acids, total saturated",10.1,G,False
+"Peanut butter, smooth style, with salt",Legumes and Legume Products,True,Total lipid (fat),51.1,G,False
+"Peanut butter, smooth style, with salt",Legumes and Legume Products,True,Energy,597.0,KCAL,False
+"Cheese, parmesan, grated",Dairy and Egg Products,False,Energy,421.0,KCAL,False
+"Cheese, parmesan, grated",Dairy and Egg Products,False,"Carbohydrate, by difference",12.4,G,False
+"Cheese, parmesan, grated",Dairy and Egg Products,False,Cholesterol,87.0,MG,False
+"Cheese, parmesan, grated",Dairy and Egg Products,False,Protein,29.6,G,False
+"Cheese, parmesan, grated",Dairy and Egg Products,False,Total lipid (fat),28.0,G,False
+"Cheese, parmesan, grated",Dairy and Egg Products,False,"Fatty acids, total saturated",15.5,G,False
+"Cheese, pasteurized process, American, vitamin D fortified",Dairy and Egg Products,False,Total lipid (fat),30.6,G,False
+"Cheese, pasteurized process, American, vitamin D fortified",Dairy and Egg Products,False,Protein,18.0,G,False
+"Cheese, pasteurized process, American, vitamin D fortified",Dairy and Egg Products,False,"Fatty acids, total saturated",18.1,G,False
+"Cheese, pasteurized process, American, vitamin D fortified",Dairy and Egg Products,False,Energy,366.0,KCAL,False
+"Cheese, pasteurized process, American, vitamin D fortified",Dairy and Egg Products,False,"Carbohydrate, by difference",5.27,G,False
+"Cheese, pasteurized process, American, vitamin D fortified",Dairy and Egg Products,False,Cholesterol,98.0,MG,False
+"Grapefruit juice, white, canned or bottled, unsweetened",Fruits and Fruit Juices,True,Total lipid (fat),0.7,G,False
+"Grapefruit juice, white, canned or bottled, unsweetened",Fruits and Fruit Juices,True,"Carbohydrate, by difference",7.59,G,False
+"Grapefruit juice, white, canned or bottled, unsweetened",Fruits and Fruit Juices,True,"Fiber, total dietary",0.2,G,False
+"Grapefruit juice, white, canned or bottled, unsweetened",Fruits and Fruit Juices,True,Protein,0.55,G,False
+"Grapefruit juice, white, canned or bottled, unsweetened",Fruits and Fruit Juices,True,Energy,37.0,KCAL,False
+"Peaches, yellow, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.5,G,False
+"Peaches, yellow, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.27,G,False
+"Peaches, yellow, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",10.1,G,False
+"Peaches, yellow, raw",Fruits and Fruit Juices,True,Energy,42.0,KCAL,False
+"Peaches, yellow, raw",Fruits and Fruit Juices,True,Protein,0.91,G,False
+"Seeds, sunflower seed kernels, dry roasted, with salt added",Nut and Seed Products,True,"Carbohydrate, by difference",17.1,G,False
+"Seeds, sunflower seed kernels, dry roasted, with salt added",Nut and Seed Products,True,Total lipid (fat),56.1,G,False
+"Seeds, sunflower seed kernels, dry roasted, with salt added",Nut and Seed Products,True,Energy,612.0,KCAL,False
+"Seeds, sunflower seed kernels, dry roasted, with salt added",Nut and Seed Products,True,"Fiber, total dietary",10.3,G,False
+"Seeds, sunflower seed kernels, dry roasted, with salt added",Nut and Seed Products,True,Protein,21.0,G,False
+"Seeds, sunflower seed kernels, dry roasted, with salt added",Nut and Seed Products,True,"Fatty acids, total saturated",5.36,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Cholesterol,80.0,MG,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Protein,18.2,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Energy,322.0,KCAL,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",2.15,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Total lipid (fat),26.2,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",9.15,G,False
+"Bread, white, commercially prepared",Baked Products,True,Total lipid (fat),3.59,G,False
+"Bread, white, commercially prepared",Baked Products,True,"Fatty acids, total saturated",0.821,G,False
+"Bread, white, commercially prepared",Baked Products,True,Protein,9.43,G,False
+"Bread, white, commercially prepared",Baked Products,True,"Fiber, total dietary",2.3,G,False
+"Bread, white, commercially prepared",Baked Products,True,Energy,270.0,KCAL,False
+"Bread, white, commercially prepared",Baked Products,True,"Carbohydrate, by difference",49.2,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Energy,169.0,KCAL,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Protein,16.7,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Cholesterol,78.0,MG,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",0.93,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Total lipid (fat),10.4,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",2.53,G,False
+"Cheese, swiss",Dairy and Egg Products,False,"Carbohydrate, by difference",1.44,G,False
+"Cheese, swiss",Dairy and Egg Products,False,Cholesterol,93.0,MG,False
+"Cheese, swiss",Dairy and Egg Products,False,Total lipid (fat),31.0,G,False
+"Cheese, swiss",Dairy and Egg Products,False,Protein,27.0,G,False
+"Cheese, swiss",Dairy and Egg Products,False,"Fatty acids, total saturated",18.2,G,False
+"Cheese, swiss",Dairy and Egg Products,False,Energy,393.0,KCAL,False
+"Kale, frozen, cooked, boiled, drained, without salt",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",5.3,G,False
+"Kale, frozen, cooked, boiled, drained, without salt",Vegetables and Vegetable Products,True,Total lipid (fat),1.21,G,False
+"Kale, frozen, cooked, boiled, drained, without salt",Vegetables and Vegetable Products,True,Protein,2.94,G,False
+"Kale, frozen, cooked, boiled, drained, without salt",Vegetables and Vegetable Products,True,Energy,36.0,KCAL,False
+"Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",Vegetables and Vegetable Products,True,Total lipid (fat),0.47,G,False
+"Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",Vegetables and Vegetable Products,True,Protein,0.81,G,False
+"Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",Vegetables and Vegetable Products,True,"Fiber, total dietary",3.2,G,False
+"Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",Vegetables and Vegetable Products,True,Energy,37.0,KCAL,False
+"Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",7.92,G,False
+"Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",Vegetables and Vegetable Products,True,"Fatty acids, total saturated",0.0,G,False
+"Mustard, prepared, yellow",Spices and Herbs,True,"Fatty acids, total saturated",0.252,G,False
+"Mustard, prepared, yellow",Spices and Herbs,True,"Carbohydrate, by difference",5.3,G,False
+"Mustard, prepared, yellow",Spices and Herbs,True,Protein,4.25,G,False
+"Mustard, prepared, yellow",Spices and Herbs,True,Total lipid (fat),3.38,G,False
+"Mustard, prepared, yellow",Spices and Herbs,True,Energy,61.0,KCAL,False
+"Mustard, prepared, yellow",Spices and Herbs,True,"Fiber, total dietary",4.3,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,"Carbohydrate, by difference",63.9,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,Energy,249.0,KCAL,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,Protein,3.3,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,Total lipid (fat),0.92,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,"Fiber, total dietary",9.8,G,False
+"Kiwifruit, green, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",14.0,G,False
+"Kiwifruit, green, raw",Fruits and Fruit Juices,True,Protein,1.06,G,False
+"Kiwifruit, green, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.44,G,False
+"Kiwifruit, green, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",3.0,G,False
+"Kiwifruit, green, raw",Fruits and Fruit Juices,True,Energy,58.0,KCAL,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.18,G,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,Protein,0.82,G,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,Energy,34.0,KCAL,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",8.16,G,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",0.8,G,False
+"Nectarines, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.5,G,False
+"Nectarines, raw",Fruits and Fruit Juices,True,Protein,1.06,G,False
+"Nectarines, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",9.18,G,False
+"Nectarines, raw",Fruits and Fruit Juices,True,Energy,39.0,KCAL,False
+"Nectarines, raw",Fruits and Fruit Juices,True,"Fatty acids, total saturated",0.0,G,False
+"Nectarines, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.28,G,False
+"Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,Energy,47.0,KCAL,False
+"Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,Total lipid (fat),0.15,G,False
+"Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,"Carbohydrate, by difference",11.8,G,False
+"Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,Protein,0.91,G,False
+"Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,"Fiber, total dietary",2.0,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,"Fatty acids, total saturated",0.0,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",7.63,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.8,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.22,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,Energy,31.0,KCAL,False
+"Strawberries, raw",Fruits and Fruit Juices,True,Protein,0.64,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",3.24,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,Energy,17.0,KCAL,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",1.8,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.26,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,Protein,1.24,G,False
+"Cheese, cheddar",Dairy and Egg Products,False,Energy,408.0,KCAL,False
+"Cheese, cheddar",Dairy and Egg Products,False,Cholesterol,100.0,MG,False
+"Cheese, cheddar",Dairy and Egg Products,False,"Fatty acids, total saturated",19.2,G,False
+"Cheese, cheddar",Dairy and Egg Products,False,"Carbohydrate, by difference",2.44,G,False
+"Cheese, cheddar",Dairy and Egg Products,False,Protein,23.3,G,False
+"Cheese, cheddar",Dairy and Egg Products,False,Total lipid (fat),34.0,G,False
+"Cheese, cottage, lowfat, 2% milkfat",Dairy and Egg Products,False,"Fatty acids, total saturated",1.26,G,False
+"Cheese, cottage, lowfat, 2% milkfat",Dairy and Egg Products,False,Total lipid (fat),2.3,G,False
+"Cheese, cottage, lowfat, 2% milkfat",Dairy and Egg Products,False,"Carbohydrate, by difference",4.31,G,False
+"Cheese, cottage, lowfat, 2% milkfat",Dairy and Egg Products,False,Protein,11.0,G,False
+"Cheese, cottage, lowfat, 2% milkfat",Dairy and Egg Products,False,Cholesterol,12.0,MG,False
+"Cheese, cottage, lowfat, 2% milkfat",Dairy and Egg Products,False,Energy,84.0,KCAL,False
+"Cheese, mozzarella, low moisture, part-skim",Dairy and Egg Products,False,Cholesterol,65.0,MG,False
+"Cheese, mozzarella, low moisture, part-skim",Dairy and Egg Products,False,"Fatty acids, total saturated",11.7,G,False
+"Cheese, mozzarella, low moisture, part-skim",Dairy and Egg Products,False,"Carbohydrate, by difference",4.44,G,False
+"Cheese, mozzarella, low moisture, part-skim",Dairy and Egg Products,False,Protein,23.7,G,False
+"Cheese, mozzarella, low moisture, part-skim",Dairy and Egg Products,False,Energy,298.0,KCAL,False
+"Cheese, mozzarella, low moisture, part-skim",Dairy and Egg Products,False,Total lipid (fat),20.4,G,False
+"Egg, whole, dried",Dairy and Egg Products,False,Energy,575.0,KCAL,False
+"Egg, whole, dried",Dairy and Egg Products,False,Total lipid (fat),39.8,G,False
+"Egg, whole, dried",Dairy and Egg Products,False,"Carbohydrate, by difference",1.87,G,False
+"Egg, whole, dried",Dairy and Egg Products,False,Protein,48.1,G,False
+"Egg, whole, dried",Dairy and Egg Products,False,Cholesterol,1700.0,MG,False
+"Egg, yolk, raw, frozen, pasteurized",Dairy and Egg Products,False,Protein,15.6,G,False
+"Egg, yolk, raw, frozen, pasteurized",Dairy and Egg Products,False,Cholesterol,1000.0,MG,False
+"Egg, yolk, raw, frozen, pasteurized",Dairy and Egg Products,False,"Carbohydrate, by difference",0.59,G,False
+"Egg, yolk, raw, frozen, pasteurized",Dairy and Egg Products,False,Total lipid (fat),25.1,G,False
+"Egg, yolk, raw, frozen, pasteurized",Dairy and Egg Products,False,Energy,296.0,KCAL,False
+"Egg, yolk, dried",Dairy and Egg Products,False,Protein,34.2,G,False
+"Egg, yolk, dried",Dairy and Egg Products,False,"Carbohydrate, by difference",1.07,G,False
+"Egg, yolk, dried",Dairy and Egg Products,False,Total lipid (fat),55.5,G,False
+"Egg, yolk, dried",Dairy and Egg Products,False,Energy,654.0,KCAL,False
+"Egg, yolk, dried",Dairy and Egg Products,False,Cholesterol,2340.0,MG,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Cholesterol,78.0,MG,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,"Carbohydrate, by difference",2.07,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Total lipid (fat),24.3,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Energy,326.0,KCAL,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Protein,24.5,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,"Fatty acids, total saturated",13.7,G,False
+"Yogurt, Greek, plain, nonfat",Dairy and Egg Products,False,Energy,61.0,KCAL,False
+"Yogurt, Greek, plain, nonfat",Dairy and Egg Products,False,"Fatty acids, total saturated",0.108,G,False
+"Yogurt, Greek, plain, nonfat",Dairy and Egg Products,False,Total lipid (fat),0.37,G,False
+"Yogurt, Greek, plain, nonfat",Dairy and Egg Products,False,"Carbohydrate, by difference",3.64,G,False
+"Yogurt, Greek, plain, nonfat",Dairy and Egg Products,False,Cholesterol,5.0,MG,False
+"Yogurt, Greek, plain, nonfat",Dairy and Egg Products,False,Protein,10.3,G,False
+"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,False,Cholesterol,4.0,MG,False
+"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,False,Total lipid (fat),0.15,G,False
+"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,False,Energy,83.0,KCAL,False
+"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,False,"Fatty acids, total saturated",0.103,G,False
+"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,False,"Carbohydrate, by difference",12.2,G,False
+"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,False,Protein,8.06,G,False
+"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,False,"Fiber, total dietary",0.6,G,False
+"Oil, coconut",Fats and Oils,True,Energy,833.0,KCAL,False
+"Oil, coconut",Fats and Oils,True,"Carbohydrate, by difference",0.84,G,False
+"Oil, coconut",Fats and Oils,True,Protein,0.0,G,False
+"Oil, coconut",Fats and Oils,True,"Fatty acids, total saturated",82.5,G,False
+"Oil, coconut",Fats and Oils,True,Total lipid (fat),99.1,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,"Fatty acids, total saturated",2.97,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Cholesterol,104.0,MG,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Protein,27.1,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Energy,220.0,KCAL,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,"Carbohydrate, by difference",0.0,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Total lipid (fat),11.6,G,False
+"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,False,Energy,156.0,KCAL,False
+"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,False,Total lipid (fat),5.95,G,False
+"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,False,Protein,23.9,G,False
+"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,False,Cholesterol,127.0,MG,False
+"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,False,"Fatty acids, total saturated",1.6,G,False
+"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,False,"Carbohydrate, by difference",0.0,G,False
+"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",Poultry Products,False,"Carbohydrate, by difference",0.0,G,False
+"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",Poultry Products,False,Protein,32.1,G,False
+"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",Poultry Products,False,Total lipid (fat),3.24,G,False
+"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",Poultry Products,False,"Fatty acids, total saturated",1.01,G,False
+"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",Poultry Products,False,Cholesterol,116.0,MG,False
+"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",Poultry Products,False,Energy,166.0,KCAL,False
+"Sauce, pasta, spaghetti/marinara, ready-to-serve","Soups, Sauces, and Gravies",True,"Fatty acids, total saturated",0.17,G,False
+"Sauce, pasta, spaghetti/marinara, ready-to-serve","Soups, Sauces, and Gravies",True,Total lipid (fat),1.48,G,False
+"Sauce, pasta, spaghetti/marinara, ready-to-serve","Soups, Sauces, and Gravies",True,Protein,1.41,G,False
+"Sauce, pasta, spaghetti/marinara, ready-to-serve","Soups, Sauces, and Gravies",True,Energy,45.0,KCAL,False
+"Sauce, pasta, spaghetti/marinara, ready-to-serve","Soups, Sauces, and Gravies",True,"Carbohydrate, by difference",8.05,G,False
+"Sauce, pasta, spaghetti/marinara, ready-to-serve","Soups, Sauces, and Gravies",True,"Fiber, total dietary",1.8,G,False
+"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",Sausages and Luncheon Meats,False,Energy,106.0,KCAL,False
+"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",Sausages and Luncheon Meats,False,Total lipid (fat),3.73,G,False
+"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",Sausages and Luncheon Meats,False,Protein,16.7,G,False
+"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",0.27,G,False
+"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",1.12,G,False
+"Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,"Fiber, total dietary",3.1,G,False
+"Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,Energy,57.0,KCAL,False
+"Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,"Carbohydrate, by difference",15.1,G,False
+"Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,Total lipid (fat),0.16,G,False
+"Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",Fruits and Fruit Juices,True,Protein,0.38,G,False
+"Olives, green, Manzanilla, stuffed with pimiento",Fruits and Fruit Juices,True,"Fatty acids, total saturated",2.3,G,False
+"Olives, green, Manzanilla, stuffed with pimiento",Fruits and Fruit Juices,True,Energy,130.0,KCAL,False
+"Olives, green, Manzanilla, stuffed with pimiento",Fruits and Fruit Juices,True,Total lipid (fat),12.9,G,False
+"Olives, green, Manzanilla, stuffed with pimiento",Fruits and Fruit Juices,True,"Fiber, total dietary",4.0,G,False
+"Olives, green, Manzanilla, stuffed with pimiento",Fruits and Fruit Juices,True,Protein,1.15,G,False
+"Olives, green, Manzanilla, stuffed with pimiento",Fruits and Fruit Juices,True,"Carbohydrate, by difference",4.96,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",2.63,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Protein,19.3,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Cholesterol,107.0,MG,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Energy,346.0,KCAL,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Total lipid (fat),28.1,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",9.45,G,False
+"Cookies, oatmeal, soft, with raisins",Baked Products,True,"Fiber, total dietary",3.3,G,False
+"Cookies, oatmeal, soft, with raisins",Baked Products,True,"Carbohydrate, by difference",69.6,G,False
+"Cookies, oatmeal, soft, with raisins",Baked Products,True,Energy,430.0,KCAL,False
+"Cookies, oatmeal, soft, with raisins",Baked Products,True,Protein,5.79,G,False
+"Cookies, oatmeal, soft, with raisins",Baked Products,True,"Fatty acids, total saturated",4.78,G,False
+"Cookies, oatmeal, soft, with raisins",Baked Products,True,Total lipid (fat),14.3,G,False
+"Tomatoes, canned, red, ripe, diced",Vegetables and Vegetable Products,True,Total lipid (fat),0.5,G,False
+"Tomatoes, canned, red, ripe, diced",Vegetables and Vegetable Products,True,Protein,0.84,G,False
+"Tomatoes, canned, red, ripe, diced",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",3.32,G,False
+"Tomatoes, canned, red, ripe, diced",Vegetables and Vegetable Products,True,Energy,18.0,KCAL,False
+"Fish, haddock, raw",Finfish and Shellfish Products,False,Cholesterol,54.0,MG,False
+"Fish, haddock, raw",Finfish and Shellfish Products,False,"Fatty acids, total saturated",0.093,G,False
+"Fish, haddock, raw",Finfish and Shellfish Products,False,"Carbohydrate, by difference",0.0,G,False
+"Fish, haddock, raw",Finfish and Shellfish Products,False,Energy,74.0,KCAL,False
+"Fish, haddock, raw",Finfish and Shellfish Products,False,Total lipid (fat),0.45,G,False
+"Fish, haddock, raw",Finfish and Shellfish Products,False,Protein,16.3,G,False
+"Fish, pollock, raw",Finfish and Shellfish Products,False,Energy,56.0,KCAL,False
+"Fish, pollock, raw",Finfish and Shellfish Products,False,"Carbohydrate, by difference",0.0,G,False
+"Fish, pollock, raw",Finfish and Shellfish Products,False,Total lipid (fat),0.41,G,False
+"Fish, pollock, raw",Finfish and Shellfish Products,False,Protein,12.3,G,False
+"Fish, pollock, raw",Finfish and Shellfish Products,False,"Fatty acids, total saturated",0.128,G,False
+"Fish, pollock, raw",Finfish and Shellfish Products,False,Cholesterol,46.0,MG,False
+"Fish, tuna, light, canned in water, drained solids",Finfish and Shellfish Products,False,"Carbohydrate, by difference",0.08,G,False
+"Fish, tuna, light, canned in water, drained solids",Finfish and Shellfish Products,False,Protein,19.0,G,False
+"Fish, tuna, light, canned in water, drained solids",Finfish and Shellfish Products,False,Total lipid (fat),0.94,G,False
+"Fish, tuna, light, canned in water, drained solids",Finfish and Shellfish Products,False,Cholesterol,36.0,MG,False
+"Fish, tuna, light, canned in water, drained solids",Finfish and Shellfish Products,False,"Fatty acids, total saturated",0.224,G,False
+"Fish, tuna, light, canned in water, drained solids",Finfish and Shellfish Products,False,Energy,90.0,KCAL,False
+"Sugars, granulated",Sweets,True,Energy,385.0,KCAL,False
+"Sugars, granulated",Sweets,True,"Carbohydrate, by difference",99.6,G,False
+"Sugars, granulated",Sweets,True,Protein,0.0,G,False
+"Sugars, granulated",Sweets,True,Total lipid (fat),0.32,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,"Carbohydrate, by difference",25.5,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Cholesterol,24.0,MG,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Energy,260.0,KCAL,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,"Fatty acids, total saturated",2.68,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,"Fiber, total dietary",1.0,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Protein,8.88,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Total lipid (fat),13.6,G,False
+"Restaurant, Chinese, fried rice, without meat",Restaurant Foods,True,Energy,174.0,KCAL,False
+"Restaurant, Chinese, fried rice, without meat",Restaurant Foods,True,"Carbohydrate, by difference",32.5,G,False
+"Restaurant, Chinese, fried rice, without meat",Restaurant Foods,True,"Fatty acids, total saturated",0.493,G,False
+"Restaurant, Chinese, fried rice, without meat",Restaurant Foods,True,Total lipid (fat),3.19,G,False
+"Restaurant, Chinese, fried rice, without meat",Restaurant Foods,True,Protein,3.84,G,False
+"Restaurant, Latino, tamale, pork",Restaurant Foods,True,"Fatty acids, total saturated",2.69,G,False
+"Restaurant, Latino, tamale, pork",Restaurant Foods,True,Total lipid (fat),9.04,G,False
+"Restaurant, Latino, tamale, pork",Restaurant Foods,True,"Carbohydrate, by difference",15.8,G,False
+"Restaurant, Latino, tamale, pork",Restaurant Foods,True,Protein,7.38,G,False
+"Restaurant, Latino, tamale, pork",Restaurant Foods,True,"Fiber, total dietary",2.4,G,False
+"Restaurant, Latino, tamale, pork",Restaurant Foods,True,Cholesterol,20.0,MG,False
+"Restaurant, Latino, tamale, pork",Restaurant Foods,True,Energy,174.0,KCAL,False
+"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Restaurant Foods,True,Energy,229.0,KCAL,False
+"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Restaurant Foods,True,Protein,5.59,G,False
+"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Restaurant Foods,True,Total lipid (fat),9.01,G,False
+"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Restaurant Foods,True,"Carbohydrate, by difference",31.5,G,False
+"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Restaurant Foods,True,"Fiber, total dietary",5.8,G,False
+"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Restaurant Foods,True,"Fatty acids, total saturated",2.19,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Energy,155.0,KCAL,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Total lipid (fat),6.39,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,"Fatty acids, total saturated",2.56,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Protein,22.8,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Cholesterol,58.0,MG,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Energy,176.0,KCAL,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Protein,27.7,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Total lipid (fat),6.36,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Cholesterol,85.0,MG,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,"Fatty acids, total saturated",2.47,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Energy,122.0,KCAL,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Total lipid (fat),2.48,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Fatty acids, total saturated",0.953,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Protein,23.4,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Cholesterol,62.0,MG,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Total lipid (fat),2.41,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Cholesterol,63.0,MG,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Energy,123.0,KCAL,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Fatty acids, total saturated",0.924,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Protein,23.7,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,"Fatty acids, total saturated",4.68,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Cholesterol,80.0,MG,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Total lipid (fat),11.4,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Protein,27.3,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Energy,219.0,KCAL,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Protein,22.7,G,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Cholesterol,57.0,MG,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Energy,145.0,KCAL,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Total lipid (fat),5.32,G,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,"Fatty acids, total saturated",2.07,G,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Bread, whole-wheat, commercially prepared",Baked Products,True,Total lipid (fat),3.55,G,False
+"Bread, whole-wheat, commercially prepared",Baked Products,True,Protein,12.3,G,False
+"Bread, whole-wheat, commercially prepared",Baked Products,True,"Fatty acids, total saturated",0.732,G,False
+"Bread, whole-wheat, commercially prepared",Baked Products,True,"Fiber, total dietary",6.0,G,False
+"Bread, whole-wheat, commercially prepared",Baked Products,True,"Carbohydrate, by difference",43.1,G,False
+"Bread, whole-wheat, commercially prepared",Baked Products,True,Energy,254.0,KCAL,False
+"Beans, Dry, Dark Red Kidney (0% moisture)",Legumes and Legume Products,True,Protein,25.9,G,False
+"Beans, Dry, Dark Red Kidney (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Dark Red Kidney (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.31,G,False
+"Beans, Dry, Pink (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Pink (0% moisture)",Legumes and Legume Products,True,Protein,23.4,G,False
+"Beans, Dry, Pink (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.2,G,False
+"Beans, Dry, Navy (0% moisture)",Legumes and Legume Products,True,Protein,24.1,G,False
+"Beans, Dry, Navy (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.51,G,False
+"Beans, Dry, Navy (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Light Red Kidney (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.03,G,False
+"Beans, Dry, Light Red Kidney (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.5,G,False
+"Beans, Dry, Light Red Kidney (0% moisture)",Legumes and Legume Products,True,Protein,25.0,G,False
+"Beans, Dry, Brown (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.12,G,False
+"Beans, Dry, Brown (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Brown (0% moisture)",Legumes and Legume Products,True,Protein,25.6,G,False
+"Beans, Dry, Flor de Mayo (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),0.86,G,False
+"Beans, Dry, Flor de Mayo (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.0,G,False
+"Beans, Dry, Flor de Mayo (0% moisture)",Legumes and Legume Products,True,Protein,23.3,G,False
+"Beans, Dry, Carioca (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.44,G,False
+"Beans, Dry, Carioca (0% moisture)",Legumes and Legume Products,True,Protein,25.2,G,False
+"Beans, Dry, Carioca (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.5,G,False
+"Beans, Dry, Tan (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.14,G,False
+"Beans, Dry, Tan (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.4,G,False
+"Beans, Dry, Tan (0% moisture)",Legumes and Legume Products,True,Protein,26.8,G,False
+"Beans, Dry, Pinto (0% moisture)",Legumes and Legume Products,True,Protein,23.7,G,False
+"Beans, Dry, Pinto (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Pinto (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.24,G,False
+"Beans, Dry, Small Red (0% moisture)",Legumes and Legume Products,True,Protein,23.5,G,False
+"Beans, Dry, Small Red (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Small Red (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.28,G,False
+"Beans, Dry, Medium Red (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Medium Red (0% moisture)",Legumes and Legume Products,True,Protein,25.5,G,False
+"Beans, Dry, Medium Red (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.04,G,False
+"Beans, Dry, Cranberry (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Cranberry (0% moisture)",Legumes and Legume Products,True,Protein,24.4,G,False
+"Beans, Dry, Cranberry (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.23,G,False
+"Beans, Dry, Light Tan (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.28,G,False
+"Beans, Dry, Light Tan (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Light Tan (0% moisture)",Legumes and Legume Products,True,Protein,24.6,G,False
+"Beans, Dry, Black (0% moisture)",Legumes and Legume Products,True,Protein,24.4,G,False
+"Beans, Dry, Black (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.45,G,False
+"Beans, Dry, Black (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.2,G,False
+"Beans, Dry, Small White (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.32,G,False
+"Beans, Dry, Small White (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Small White (0% moisture)",Legumes and Legume Products,True,Protein,24.5,G,False
+"Beans, Dry, Red (0% moisture)",Legumes and Legume Products,True,Protein,21.3,G,False
+"Beans, Dry, Red (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.16,G,False
+"Beans, Dry, Red (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.0,G,False
+"Beans, Dry, Great Northern (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Great Northern (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.24,G,False
+"Beans, Dry, Great Northern (0% moisture)",Legumes and Legume Products,True,Protein,24.7,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Cholesterol,85.0,MG,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Protein,27.7,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,"Fatty acids, total saturated",2.47,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Total lipid (fat),6.36,G,False
+"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,True,Energy,176.0,KCAL,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Energy,155.0,KCAL,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Protein,22.8,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,"Fatty acids, total saturated",2.56,G,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Cholesterol,58.0,MG,False
+"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,True,Total lipid (fat),6.39,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Protein,23.4,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Cholesterol,62.0,MG,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Fatty acids, total saturated",0.953,G,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Energy,122.0,KCAL,False
+"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Total lipid (fat),2.48,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Protein,23.7,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Total lipid (fat),2.41,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Energy,123.0,KCAL,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Fatty acids, total saturated",0.924,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,True,Cholesterol,63.0,MG,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Energy,145.0,KCAL,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,"Fatty acids, total saturated",2.07,G,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Cholesterol,57.0,MG,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Protein,22.7,G,False
+"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,True,Total lipid (fat),5.32,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Energy,219.0,KCAL,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Protein,27.3,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,"Carbohydrate, by difference",0.0,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Cholesterol,80.0,MG,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,Total lipid (fat),11.4,G,False
+"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,True,"Fatty acids, total saturated",4.68,G,False
+"Carrots, frozen, unprepared",Vegetables and Vegetable Products,True,"Fiber, total dietary",3.2,G,False
+"Carrots, frozen, unprepared",Vegetables and Vegetable Products,True,"Fatty acids, total saturated",0.0,G,False
+"Carrots, frozen, unprepared",Vegetables and Vegetable Products,True,Total lipid (fat),0.47,G,False
+"Carrots, frozen, unprepared",Vegetables and Vegetable Products,True,Energy,37.0,KCAL,False
+"Carrots, frozen, unprepared",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",7.92,G,False
+"Carrots, frozen, unprepared",Vegetables and Vegetable Products,True,Protein,0.81,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,"Carbohydrate, by difference",2.07,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Cholesterol,78.0,MG,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Total lipid (fat),24.3,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Protein,24.5,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,"Fatty acids, total saturated",13.7,G,False
+"Cheese, dry white, queso seco",Dairy and Egg Products,False,Energy,326.0,KCAL,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Total lipid (fat),11.0,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Energy,157.0,KCAL,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,"Carbohydrate, by difference",6.86,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Protein,7.81,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,"Fatty acids, total saturated",6.97,G,False
+"Cheese, ricotta, whole milk",Dairy and Egg Products,False,Cholesterol,48.0,MG,False
+"Cheese, swiss",Dairy and Egg Products,False,"Fatty acids, total saturated",18.2,G,False
+"Cheese, swiss",Dairy and Egg Products,False,Protein,27.0,G,False
+"Cheese, swiss",Dairy and Egg Products,False,Total lipid (fat),31.0,G,False
+"Cheese, swiss",Dairy and Egg Products,False,Cholesterol,93.0,MG,False
+"Cheese, swiss",Dairy and Egg Products,False,Energy,393.0,KCAL,False
+"Cheese, swiss",Dairy and Egg Products,False,"Carbohydrate, by difference",1.44,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,Total lipid (fat),0.92,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,"Fiber, total dietary",9.8,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,"Carbohydrate, by difference",63.9,G,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,Energy,249.0,KCAL,False
+"Figs, dried, uncooked",Fruits and Fruit Juices,True,Protein,3.3,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,Protein,1.24,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",1.8,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.26,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",3.24,G,False
+"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,True,Energy,17.0,KCAL,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,Protein,0.82,G,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",0.8,G,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,Energy,34.0,KCAL,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.18,G,False
+"Melons, cantaloupe, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",8.16,G,False
+"Oranges, raw, navels",Fruits and Fruit Juices,True,"Carbohydrate, by difference",11.8,G,False
+"Oranges, raw, navels",Fruits and Fruit Juices,True,Protein,0.91,G,False
+"Oranges, raw, navels",Fruits and Fruit Juices,True,"Fiber, total dietary",2.0,G,False
+"Oranges, raw, navels",Fruits and Fruit Juices,True,Energy,47.0,KCAL,False
+"Oranges, raw, navels",Fruits and Fruit Juices,True,Total lipid (fat),0.15,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Cholesterol,5.0,MG,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Energy,43.0,KCAL,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Protein,3.38,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Fatty acids, total saturated",0.568,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Carbohydrate, by difference",5.18,G,False
+"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Total lipid (fat),0.95,G,False
+"Pears, raw, bartlett",Fruits and Fruit Juices,True,"Fiber, total dietary",3.1,G,False
+"Pears, raw, bartlett",Fruits and Fruit Juices,True,Protein,0.38,G,False
+"Pears, raw, bartlett",Fruits and Fruit Juices,True,Total lipid (fat),0.16,G,False
+"Pears, raw, bartlett",Fruits and Fruit Juices,True,Energy,57.0,KCAL,False
+"Pears, raw, bartlett",Fruits and Fruit Juices,True,"Carbohydrate, by difference",15.1,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Cholesterol,24.0,MG,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Energy,260.0,KCAL,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,"Fatty acids, total saturated",2.68,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,"Carbohydrate, by difference",25.5,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,"Fiber, total dietary",1.0,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Protein,8.88,G,False
+"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,True,Total lipid (fat),13.6,G,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,"Carbohydrate, by difference",4.92,G,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,"Fatty acids, total saturated",0.049,G,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Energy,34.0,KCAL,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Cholesterol,3.0,MG,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Protein,3.43,G,False
+"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,False,Total lipid (fat),0.08,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,"Carbohydrate, by difference",6.74,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,Protein,1.44,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,Total lipid (fat),0.19,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,"Fiber, total dietary",1.8,G,False
+"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",True,Energy,29.0,KCAL,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Total lipid (fat),1.9,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Cholesterol,8.0,MG,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Protein,3.36,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Fatty acids, total saturated",1.11,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,"Carbohydrate, by difference",4.9,G,False
+"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,False,Energy,50.0,KCAL,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Protein,13.3,G,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Cholesterol,61.0,MG,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",11.3,G,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Energy,328.0,KCAL,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",3.37,G,False
+"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,False,Total lipid (fat),28.7,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",2.15,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",9.15,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Energy,322.0,KCAL,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Protein,18.2,G,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Cholesterol,80.0,MG,False
+"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,False,Total lipid (fat),26.2,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Energy,346.0,KCAL,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Cholesterol,107.0,MG,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Total lipid (fat),28.1,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",2.63,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,Protein,19.3,G,False
+"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",9.45,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Cholesterol,12.0,MG,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Protein,3.27,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Energy,60.0,KCAL,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,"Carbohydrate, by difference",4.63,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,Total lipid (fat),3.2,G,False
+"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,False,"Fatty acids, total saturated",1.86,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Total lipid (fat),10.4,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Cholesterol,78.0,MG,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,"Fatty acids, total saturated",2.53,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,"Carbohydrate, by difference",0.93,G,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Energy,169.0,KCAL,False
+"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,False,Protein,16.7,G,False
+"Sugars, granulated",Sweets,True,Energy,385.0,KCAL,False
+"Sugars, granulated",Sweets,True,Protein,0.0,G,False
+"Sugars, granulated",Sweets,True,Total lipid (fat),0.32,G,False
+"Sugars, granulated",Sweets,True,"Carbohydrate, by difference",99.6,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Total lipid (fat),11.6,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Protein,27.1,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Energy,220.0,KCAL,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,"Fatty acids, total saturated",2.97,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,"Carbohydrate, by difference",0.0,G,False
+"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,False,Cholesterol,104.0,MG,False
+"Ham, sliced, restaurant",Pork Products,True,Energy,121.0,KCAL,False
+"Ham, sliced, restaurant",Pork Products,True,"Fatty acids, total saturated",1.25,G,False
+"Ham, sliced, restaurant",Pork Products,True,"Carbohydrate, by difference",2.36,G,False
+"Ham, sliced, restaurant",Pork Products,True,Protein,19.6,G,False
+"Ham, sliced, restaurant",Pork Products,True,Total lipid (fat),3.68,G,False
+"Cheese, American, restaurant",Dairy and Egg Products,False,"Fatty acids, total saturated",17.7,G,False
+"Cheese, American, restaurant",Dairy and Egg Products,False,Energy,375.0,KCAL,False
+"Cheese, American, restaurant",Dairy and Egg Products,False,Total lipid (fat),31.1,G,False
+"Cheese, American, restaurant",Dairy and Egg Products,False,Protein,17.5,G,False
+"Cheese, American, restaurant",Dairy and Egg Products,False,"Carbohydrate, by difference",6.35,G,False
+"Beans, Dry, Medium Red (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Medium Red (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.04,G,False
+"Beans, Dry, Medium Red (0% moisture)",Legumes and Legume Products,True,Protein,25.5,G,False
+"Beans, Dry, Red (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.0,G,False
+"Beans, Dry, Red (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.16,G,False
+"Beans, Dry, Red (0% moisture)",Legumes and Legume Products,True,Protein,21.3,G,False
+"Beans, Dry, Flor de Mayo (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),0.86,G,False
+"Beans, Dry, Flor de Mayo (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.0,G,False
+"Beans, Dry, Flor de Mayo (0% moisture)",Legumes and Legume Products,True,Protein,23.3,G,False
+"Beans, Dry, Brown (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Brown (0% moisture)",Legumes and Legume Products,True,Protein,25.6,G,False
+"Beans, Dry, Brown (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.12,G,False
+"Beans, Dry, Tan (0% moisture)",Legumes and Legume Products,True,Protein,26.8,G,False
+"Beans, Dry, Tan (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.4,G,False
+"Beans, Dry, Tan (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.14,G,False
+"Beans, Dry, Light Tan (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.28,G,False
+"Beans, Dry, Light Tan (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Light Tan (0% moisture)",Legumes and Legume Products,True,Protein,24.6,G,False
+"Beans, Dry, Carioca (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.5,G,False
+"Beans, Dry, Carioca (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.44,G,False
+"Beans, Dry, Carioca (0% moisture)",Legumes and Legume Products,True,Protein,25.2,G,False
+"Beans, Dry, Cranberry (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.23,G,False
+"Beans, Dry, Cranberry (0% moisture)",Legumes and Legume Products,True,Protein,24.4,G,False
+"Beans, Dry, Cranberry (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Light Red Kidney (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.5,G,False
+"Beans, Dry, Light Red Kidney (0% moisture)",Legumes and Legume Products,True,Protein,25.0,G,False
+"Beans, Dry, Light Red Kidney (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.03,G,False
+"Beans, Dry, Pink (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Pink (0% moisture)",Legumes and Legume Products,True,Protein,23.4,G,False
+"Beans, Dry, Pink (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.2,G,False
+"Beans, Dry, Dark Red Kidney (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Dark Red Kidney (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.31,G,False
+"Beans, Dry, Dark Red Kidney (0% moisture)",Legumes and Legume Products,True,Protein,25.9,G,False
+"Beans, Dry, Navy (0% moisture)",Legumes and Legume Products,True,Protein,24.1,G,False
+"Beans, Dry, Navy (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Navy (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.51,G,False
+"Beans, Dry, Small White (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.32,G,False
+"Beans, Dry, Small White (0% moisture)",Legumes and Legume Products,True,Protein,24.5,G,False
+"Beans, Dry, Small White (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Beans, Dry, Small Red (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.28,G,False
+"Beans, Dry, Small Red (0% moisture)",Legumes and Legume Products,True,Protein,23.5,G,False
+"Beans, Dry, Small Red (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Black (0% moisture)",Legumes and Legume Products,True,Protein,24.4,G,False
+"Beans, Dry, Black (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.2,G,False
+"Beans, Dry, Black (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.45,G,False
+"Beans, Dry, Pinto (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.24,G,False
+"Beans, Dry, Pinto (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.1,G,False
+"Beans, Dry, Pinto (0% moisture)",Legumes and Legume Products,True,Protein,23.7,G,False
+"Beans, Dry, Great Northern (0% moisture)",Legumes and Legume Products,True,Protein,24.7,G,False
+"Beans, Dry, Great Northern (0% moisture)",Legumes and Legume Products,True,Total lipid (fat),1.24,G,False
+"Beans, Dry, Great Northern (0% moisture)",Legumes and Legume Products,True,"Fiber, total dietary",4.3,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",2.4,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",6.27,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.34,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,"Fatty acids, total saturated",0.039,G,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,Energy,31.0,KCAL,False
+"Broccoli, raw",Vegetables and Vegetable Products,True,Protein,2.57,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.22,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,Energy,31.0,KCAL,False
+"Strawberries, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.8,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,"Fatty acids, total saturated",0.0,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",7.63,G,False
+"Strawberries, raw",Fruits and Fruit Juices,True,Protein,0.64,G,False
+"Ketchup, restaurant",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",26.8,G,False
+"Ketchup, restaurant",Vegetables and Vegetable Products,True,Protein,1.11,G,False
+"Ketchup, restaurant",Vegetables and Vegetable Products,True,Energy,117.0,KCAL,False
+"Ketchup, restaurant",Vegetables and Vegetable Products,True,Total lipid (fat),0.55,G,False
+"Eggs, Grade A, Large, egg white",Dairy and Egg Products,False,Energy,55.0,KCAL,False
+"Eggs, Grade A, Large, egg white",Dairy and Egg Products,False,"Carbohydrate, by difference",2.36,G,False
+"Eggs, Grade A, Large, egg white",Dairy and Egg Products,False,Protein,10.7,G,False
+"Eggs, Grade A, Large, egg white",Dairy and Egg Products,False,Total lipid (fat),0.0,G,False
+"Eggs, Grade A, Large, egg yolk",Dairy and Egg Products,False,Protein,16.2,G,False
+"Eggs, Grade A, Large, egg yolk",Dairy and Egg Products,False,"Carbohydrate, by difference",1.02,G,False
+"Eggs, Grade A, Large, egg yolk",Dairy and Egg Products,False,Energy,334.0,KCAL,False
+"Eggs, Grade A, Large, egg yolk",Dairy and Egg Products,False,Total lipid (fat),28.8,G,False
+"Oil, canola",Fats and Oils,True,"Fatty acids, total saturated",6.61,G,False
+"Oil, corn",Fats and Oils,True,"Fatty acids, total saturated",13.4,G,False
+"Oil, soybean",Fats and Oils,True,"Fatty acids, total saturated",14.9,G,False
+"Oil, olive, extra virgin",Fats and Oils,True,"Fatty acids, total saturated",15.4,G,False
+"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,False,"Carbohydrate, by difference",0.96,G,False
+"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,False,Total lipid (fat),9.96,G,False
+"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,False,Cholesterol,411.0,MG,False
+"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,False,Protein,12.4,G,False
+"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,False,"Fatty acids, total saturated",3.2,G,False
+"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,False,"Fiber, total dietary",0.0,G,False
+"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,False,Energy,148.0,KCAL,False
+"Pork, cured, bacon, cooked, restaurant",Pork Products,True,"Carbohydrate, by difference",2.1,G,False
+"Pork, cured, bacon, cooked, restaurant",Pork Products,True,Energy,500.0,KCAL,False
+"Pork, cured, bacon, cooked, restaurant",Pork Products,True,"Fatty acids, total saturated",12.6,G,False
+"Pork, cured, bacon, cooked, restaurant",Pork Products,True,Protein,40.9,G,False
+"Pork, cured, bacon, cooked, restaurant",Pork Products,True,Total lipid (fat),36.5,G,False
+"Butter, stick, unsalted",Dairy and Egg Products,False,Total lipid (fat),81.5,G,False
+"Butter, stick, unsalted",Dairy and Egg Products,False,Cholesterol,234.0,MG,False
+"Flour, wheat, all-purpose, enriched, bleached",Cereal Grains and Pasta,True,"Carbohydrate, by difference",77.3,G,False
+"Flour, wheat, all-purpose, enriched, bleached",Cereal Grains and Pasta,True,Energy,366.0,KCAL,False
+"Flour, wheat, all-purpose, enriched, bleached",Cereal Grains and Pasta,True,Protein,10.9,G,False
+"Flour, wheat, all-purpose, enriched, bleached",Cereal Grains and Pasta,True,Total lipid (fat),1.48,G,False
+"Flour, wheat, all-purpose, enriched, unbleached",Cereal Grains and Pasta,True,Protein,13.1,G,False
+"Flour, wheat, all-purpose, enriched, unbleached",Cereal Grains and Pasta,True,"Carbohydrate, by difference",73.2,G,False
+"Flour, wheat, all-purpose, enriched, unbleached",Cereal Grains and Pasta,True,Total lipid (fat),1.48,G,False
+"Flour, wheat, all-purpose, enriched, unbleached",Cereal Grains and Pasta,True,Energy,358.0,KCAL,False
+"Flour, wheat, all-purpose, unenriched, unbleached",Cereal Grains and Pasta,True,Energy,362.0,KCAL,False
+"Flour, wheat, all-purpose, unenriched, unbleached",Cereal Grains and Pasta,True,Total lipid (fat),1.7,G,False
+"Flour, wheat, all-purpose, unenriched, unbleached",Cereal Grains and Pasta,True,"Fiber, total dietary",3.0,G,False
+"Flour, wheat, all-purpose, unenriched, unbleached",Cereal Grains and Pasta,True,Protein,12.0,G,False
+"Flour, wheat, all-purpose, unenriched, unbleached",Cereal Grains and Pasta,True,"Carbohydrate, by difference",74.6,G,False
+"Flour, whole wheat, unenriched",Cereal Grains and Pasta,True,Energy,370.0,KCAL,False
+"Flour, whole wheat, unenriched",Cereal Grains and Pasta,True,"Carbohydrate, by difference",71.2,G,False
+"Flour, whole wheat, unenriched",Cereal Grains and Pasta,True,"Fiber, total dietary",10.6,G,False
+"Flour, whole wheat, unenriched",Cereal Grains and Pasta,True,Total lipid (fat),2.73,G,False
+"Flour, whole wheat, unenriched",Cereal Grains and Pasta,True,Protein,15.1,G,False
+"Flour, bread, white, enriched, unbleached",Cereal Grains and Pasta,True,Total lipid (fat),1.65,G,False
+"Flour, bread, white, enriched, unbleached",Cereal Grains and Pasta,True,Protein,14.3,G,False
+"Flour, bread, white, enriched, unbleached",Cereal Grains and Pasta,True,Energy,363.0,KCAL,False
+"Flour, bread, white, enriched, unbleached",Cereal Grains and Pasta,True,"Carbohydrate, by difference",72.8,G,False
+"Flour, rice, white, unenriched",Cereal Grains and Pasta,True,Total lipid (fat),1.3,G,False
+"Flour, rice, white, unenriched",Cereal Grains and Pasta,True,"Carbohydrate, by difference",79.8,G,False
+"Flour, rice, white, unenriched",Cereal Grains and Pasta,True,"Fiber, total dietary",0.5,G,False
+"Flour, rice, white, unenriched",Cereal Grains and Pasta,True,Energy,359.0,KCAL,False
+"Flour, rice, white, unenriched",Cereal Grains and Pasta,True,Protein,6.94,G,False
+"Flour, corn, yellow, fine meal, enriched",Cereal Grains and Pasta,True,"Fiber, total dietary",4.3,G,False
+"Flour, corn, yellow, fine meal, enriched",Cereal Grains and Pasta,True,Protein,6.2,G,False
+"Flour, corn, yellow, fine meal, enriched",Cereal Grains and Pasta,True,Energy,364.0,KCAL,False
+"Flour, corn, yellow, fine meal, enriched",Cereal Grains and Pasta,True,"Carbohydrate, by difference",80.8,G,False
+"Flour, corn, yellow, fine meal, enriched",Cereal Grains and Pasta,True,Total lipid (fat),1.74,G,False
+"Butter, stick, salted",Dairy and Egg Products,False,Cholesterol,235.0,MG,False
+"Butter, stick, salted",Dairy and Egg Products,False,Total lipid (fat),82.2,G,False
+"Butter, stick, salted",Dairy and Egg Products,False,"Fatty acids, total saturated",45.6,G,False
+"Onions, red, raw",Vegetables and Vegetable Products,True,Energy,44.0,KCAL,False
+"Onions, red, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",2.2,G,False
+"Onions, red, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",9.93,G,False
+"Onions, red, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.1,G,False
+"Onions, red, raw",Vegetables and Vegetable Products,True,Protein,0.94,G,False
+"Onions, yellow, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",1.9,G,False
+"Onions, yellow, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.05,G,False
+"Onions, yellow, raw",Vegetables and Vegetable Products,True,Protein,0.83,G,False
+"Onions, yellow, raw",Vegetables and Vegetable Products,True,Energy,38.0,KCAL,False
+"Onions, yellow, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",8.61,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",20.1,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,Protein,0.73,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,Energy,85.0,KCAL,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.22,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.7,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,Protein,0.74,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,Energy,97.0,KCAL,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.7,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",23.0,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.29,G,False
+"Garlic, raw",Vegetables and Vegetable Products,True,Protein,6.62,G,False
+"Garlic, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.38,G,False
+"Garlic, raw",Vegetables and Vegetable Products,True,Energy,143.0,KCAL,False
+"Garlic, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",2.7,G,False
+"Garlic, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",28.2,G,False
+"Flour, soy, defatted",Legumes and Legume Products,True,"Carbohydrate, by difference",32.9,G,False
+"Flour, soy, defatted",Legumes and Legume Products,True,Energy,366.0,KCAL,False
+"Flour, soy, defatted",Legumes and Legume Products,True,Protein,51.1,G,False
+"Flour, soy, defatted",Legumes and Legume Products,True,Total lipid (fat),3.33,G,False
+"Flour, soy, full-fat",Legumes and Legume Products,True,"Carbohydrate, by difference",27.9,G,False
+"Flour, soy, full-fat",Legumes and Legume Products,True,Total lipid (fat),20.7,G,False
+"Flour, soy, full-fat",Legumes and Legume Products,True,Energy,452.0,KCAL,False
+"Flour, soy, full-fat",Legumes and Legume Products,True,Protein,38.6,G,False
+"Flour, rice, brown",Cereal Grains and Pasta,True,"Carbohydrate, by difference",75.5,G,False
+"Flour, rice, brown",Cereal Grains and Pasta,True,Protein,7.19,G,False
+"Flour, rice, brown",Cereal Grains and Pasta,True,Energy,365.25,KCAL,False
+"Flour, rice, brown",Cereal Grains and Pasta,True,Total lipid (fat),3.85,G,False
+"Flour, rice, glutinous",Cereal Grains and Pasta,True,Protein,6.69,G,False
+"Flour, rice, glutinous",Cereal Grains and Pasta,True,Total lipid (fat),1.16,G,False
+"Flour, rice, glutinous",Cereal Grains and Pasta,True,Energy,358.0,KCAL,False
+"Flour, rice, glutinous",Cereal Grains and Pasta,True,"Carbohydrate, by difference",80.1,G,False
+"Flour, pastry, unenriched, unbleached",Cereal Grains and Pasta,True,Energy,358.0,KCAL,False
+"Flour, pastry, unenriched, unbleached",Cereal Grains and Pasta,True,Total lipid (fat),1.64,G,False
+"Flour, pastry, unenriched, unbleached",Cereal Grains and Pasta,True,Protein,8.75,G,False
+"Flour, pastry, unenriched, unbleached",Cereal Grains and Pasta,True,"Carbohydrate, by difference",77.2,G,False
+"Onions, white, raw",Vegetables and Vegetable Products,True,Total lipid (fat),0.13,G,False
+"Onions, white, raw",Vegetables and Vegetable Products,True,Energy,35.0,KCAL,False
+"Onions, white, raw",Vegetables and Vegetable Products,True,"Carbohydrate, by difference",7.68,G,False
+"Onions, white, raw",Vegetables and Vegetable Products,True,"Fiber, total dietary",1.2,G,False
+"Onions, white, raw",Vegetables and Vegetable Products,True,Protein,0.89,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.7,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,Protein,0.73,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,Energy,85.0,KCAL,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",20.1,G,False
+"Bananas, overripe, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.22,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,Energy,97.0,KCAL,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",23.0,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.7,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.29,G,False
+"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,True,Protein,0.74,G,False
+"Apples, red delicious, with skin, raw",Fruits and Fruit Juices,True,Protein,0.19,G,False
+"Apples, red delicious, with skin, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",2.0,G,False
+"Apples, red delicious, with skin, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",14.8,G,False
+"Apples, red delicious, with skin, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.21,G,False
+"Apples, red delicious, with skin, raw",Fruits and Fruit Juices,True,Energy,62.0,KCAL,False
+"Apples, honeycrisp, with skin, raw",Fruits and Fruit Juices,True,Energy,60.0,KCAL,False
+"Apples, honeycrisp, with skin, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.1,G,False
+"Apples, honeycrisp, with skin, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",1.7,G,False
+"Apples, honeycrisp, with skin, raw",Fruits and Fruit Juices,True,Protein,0.1,G,False
+"Apples, honeycrisp, with skin, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",14.7,G,False
+"Apples, granny smith, with skin, raw",Fruits and Fruit Juices,True,Protein,0.27,G,False
+"Apples, granny smith, with skin, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",2.5,G,False
+"Apples, granny smith, with skin, raw",Fruits and Fruit Juices,True,Energy,59.0,KCAL,False
+"Apples, granny smith, with skin, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.14,G,False
+"Apples, granny smith, with skin, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",14.2,G,False
+"Apples, gala, with skin, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.15,G,False
+"Apples, gala, with skin, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",2.1,G,False
+"Apples, gala, with skin, raw",Fruits and Fruit Juices,True,Protein,0.13,G,False
+"Apples, gala, with skin, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",14.8,G,False
+"Apples, gala, with skin, raw",Fruits and Fruit Juices,True,Energy,61.0,KCAL,False
+"Apples, fuji, with skin, raw",Fruits and Fruit Juices,True,Energy,65.0,KCAL,False
+"Apples, fuji, with skin, raw",Fruits and Fruit Juices,True,"Fiber, total dietary",2.1,G,False
+"Apples, fuji, with skin, raw",Fruits and Fruit Juices,True,Total lipid (fat),0.16,G,False
+"Apples, fuji, with skin, raw",Fruits and Fruit Juices,True,Protein,0.15,G,False
+"Apples, fuji, with skin, raw",Fruits and Fruit Juices,True,"Carbohydrate, by difference",15.7,G,False

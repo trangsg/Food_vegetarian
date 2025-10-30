@@ -1,0 +1,96 @@
+category_description,name,unit_name,total_amount
+Baked Products,"Carbohydrate, by difference",G,161.9
+Baked Products,Energy,KCAL,954.0
+Baked Products,"Fatty acids, total saturated",G,6.333
+Baked Products,"Fiber, total dietary",G,11.6
+Baked Products,Protein,G,27.52
+Baked Products,Total lipid (fat),G,21.44
+Beef Products,Cholesterol,MG,810.0
+Beef Products,Energy,KCAL,1880.0
+Beef Products,"Fatty acids, total saturated",G,27.314
+Beef Products,Protein,G,295.2
+Beef Products,Total lipid (fat),G,68.72
+Cereal Grains and Pasta,"Carbohydrate, by difference",G,762.5
+Cereal Grains and Pasta,Energy,KCAL,3623.25
+Cereal Grains and Pasta,"Fiber, total dietary",G,18.4
+Cereal Grains and Pasta,Protein,G,101.17
+Cereal Grains and Pasta,Total lipid (fat),G,18.73
+Dairy and Egg Products,"Carbohydrate, by difference",G,126.62
+Dairy and Egg Products,Cholesterol,MG,7225.0
+Dairy and Egg Products,Energy,KCAL,6858.0
+Dairy and Egg Products,"Fatty acids, total saturated",G,217.385
+Dairy and Egg Products,"Fiber, total dietary",G,0.6
+Dairy and Egg Products,Protein,G,526.46
+Dairy and Egg Products,Total lipid (fat),G,625.75
+Fats and Oils,"Carbohydrate, by difference",G,0.84
+Fats and Oils,Energy,KCAL,833.0
+Fats and Oils,"Fatty acids, total saturated",G,132.81
+Fats and Oils,Total lipid (fat),G,99.1
+Finfish and Shellfish Products,"Carbohydrate, by difference",G,0.08
+Finfish and Shellfish Products,Cholesterol,MG,136.0
+Finfish and Shellfish Products,Energy,KCAL,220.0
+Finfish and Shellfish Products,"Fatty acids, total saturated",G,0.445
+Finfish and Shellfish Products,Protein,G,47.6
+Finfish and Shellfish Products,Total lipid (fat),G,1.7999999999999998
+Fruits and Fruit Juices,"Carbohydrate, by difference",G,419.40999999999997
+Fruits and Fruit Juices,Energy,KCAL,1813.0
+Fruits and Fruit Juices,"Fatty acids, total saturated",G,2.3
+Fruits and Fruit Juices,"Fiber, total dietary",G,62.4
+Fruits and Fruit Juices,Protein,G,20.61
+Fruits and Fruit Juices,Total lipid (fat),G,19.63
+Legumes and Legume Products,"Carbohydrate, by difference",G,98.0
+Legumes and Legume Products,Energy,KCAL,1644.0
+Legumes and Legume Products,"Fatty acids, total saturated",G,12.32
+Legumes and Legume Products,"Fiber, total dietary",G,154.4
+Legumes and Legume Products,Protein,G,951.35
+Legumes and Legume Products,Total lipid (fat),G,133.93
+Nut and Seed Products,"Carbohydrate, by difference",G,33.3
+Nut and Seed Products,Energy,KCAL,1232.0
+Nut and Seed Products,"Fatty acids, total saturated",G,9.92
+Nut and Seed Products,"Fiber, total dietary",G,21.3
+Nut and Seed Products,Protein,G,41.4
+Nut and Seed Products,Total lipid (fat),G,113.9
+Pork Products,"Carbohydrate, by difference",G,4.46
+Pork Products,Energy,KCAL,621.0
+Pork Products,"Fatty acids, total saturated",G,13.85
+Pork Products,Protein,G,60.5
+Pork Products,Total lipid (fat),G,40.18
+Poultry Products,Cholesterol,MG,451.0
+Poultry Products,Energy,KCAL,762.0
+Poultry Products,"Fatty acids, total saturated",G,8.55
+Poultry Products,Protein,G,110.2
+Poultry Products,Total lipid (fat),G,32.39
+Restaurant Foods,"Carbohydrate, by difference",G,130.8
+Restaurant Foods,Cholesterol,MG,68.0
+Restaurant Foods,Energy,KCAL,1097.0
+Restaurant Foods,"Fatty acids, total saturated",G,10.733
+Restaurant Foods,"Fiber, total dietary",G,10.2
+Restaurant Foods,Protein,G,34.57
+Restaurant Foods,Total lipid (fat),G,48.44
+Sausages and Luncheon Meats,"Carbohydrate, by difference",G,21.32
+Sausages and Luncheon Meats,Cholesterol,MG,652.0
+Sausages and Luncheon Meats,Energy,KCAL,2750.0
+Sausages and Luncheon Meats,"Fatty acids, total saturated",G,77.38
+Sausages and Luncheon Meats,Protein,G,163.4
+Sausages and Luncheon Meats,Total lipid (fat),G,218.53
+"Soups, Sauces, and Gravies","Carbohydrate, by difference",G,21.53
+"Soups, Sauces, and Gravies",Energy,KCAL,103.0
+"Soups, Sauces, and Gravies","Fatty acids, total saturated",G,0.17
+"Soups, Sauces, and Gravies","Fiber, total dietary",G,5.4
+"Soups, Sauces, and Gravies",Protein,G,4.29
+"Soups, Sauces, and Gravies",Total lipid (fat),G,1.8599999999999999
+Spices and Herbs,"Carbohydrate, by difference",G,5.3
+Spices and Herbs,Energy,KCAL,61.0
+Spices and Herbs,"Fatty acids, total saturated",G,0.252
+Spices and Herbs,"Fiber, total dietary",G,4.3
+Spices and Herbs,Protein,G,4.25
+Spices and Herbs,Total lipid (fat),G,3.38
+Sweets,"Carbohydrate, by difference",G,199.2
+Sweets,Energy,KCAL,770.0
+Sweets,Total lipid (fat),G,0.64
+Vegetables and Vegetable Products,"Carbohydrate, by difference",G,177.04999999999998
+Vegetables and Vegetable Products,Energy,KCAL,985.0
+Vegetables and Vegetable Products,"Fatty acids, total saturated",G,2.228
+Vegetables and Vegetable Products,"Fiber, total dietary",G,32.4
+Vegetables and Vegetable Products,Protein,G,33.199999999999996
+Vegetables and Vegetable Products,Total lipid (fat),G,22.4
